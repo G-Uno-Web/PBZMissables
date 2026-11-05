@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>影之刃零 武器配装决策器 · 25 把主武器按章节推荐</title>
+<meta name="description" content="影之刃零武器怎么选：回答 4 个问题，按你的章节、打法、当前卡点给出主推武器与副手搭配。附 25 把主武器速查表（单手 / 双手 / 双持）、获取章节、核心机制，以及会随区域关闭而错过的武器。">
+<meta name="keywords" content="影之刃零 武器推荐, 影之刃零 配装, 影之刃零 武器排行, 影之刃零 斩马刀, 影之刃零 偃月刀, 影之刃零 主副手, Phantom Blade Zero best weapon">
+<meta name="theme-color" content="#f7f5ef">
+<meta property="og:type" content="article">
+<meta property="og:title" content="影之刃零 武器配装决策器 · 25 把主武器怎么选">
+<meta property="og:description" content="4 个问题匹配主推武器与副手；25 把主武器按章节速查。">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="./weapon-build.html">
+<link rel="alternate" hreflang="zh-CN" href="./weapon-build.html">
+<link rel="alternate" hreflang="en" href="./weapon-build-en.html">
+<link rel="alternate" hreflang="x-default" href="./weapon-build-en.html">
+<link rel="stylesheet" href="./assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "影之刃零哪把武器最强？",
+      "acceptedAnswer": { "@type": "Answer", "text": "没有一把通吃。按机制分：亡命斩马刀（吸血续航、削韧高）、红妆鬼斩（破盾与石蒜花削杀气）、乱莺剑（最快攻速 + 莺痕增伤）、破军（霸体冲锋破防）在不同场景都是 T0。真正决定强度的是主副手轮换：切武器会立刻回满杀气，所以副手要选攻速快的。" }
+    },
+    {
+      "@type": "Question",
+      "name": "亡命斩马刀和残钢刃为什么打不动人偶？",
+      "acceptedAnswer": { "@type": "Answer", "text": "这两把依赖流血与吸血，而人偶、金身、幻体类敌人对流血和吸血免疫。陆家村开始出现大量人偶敌人，此时应换成不依赖异常状态的武器，例如红妆鬼斩、破军、乱莺剑，或带上活木符让吸血与流血重新生效。" }
+    },
+    {
+      "@type": "Question",
+      "name": "武器强化材料不够怎么办？",
+      "acceptedAnswer": { "@type": "Answer", "text": "强化可以回退并返还全部材料：10 级以前免费回退，10 级以后消耗兵刃逆练符，20 级以后两张。所以新武器可以放心试。一周目资源大约只够重点养一把主力，副武器升到 19 级左右先停手，等确定流派再投。" }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么一定要带副手武器？",
+      "acceptedAnswer": { "@type": "Answer", "text": "杀气是这个游戏的核心资源：敌人的杀气不会自然回复，清空后无法防御。切武器会立刻回满杀气，所以副手的作用是「接续压制」和「危险时脱身」。另外红妆鬼斩的石蒜花、乱莺剑的莺痕在切武器后依然生效，副手也能铺场。" }
+    }
+  ]
+}
+</script>
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8335716084958178" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <p class="kicker">Phantom Blade Zero · 配装</p>
+      <div class="lang" role="group" aria-label="语言 / Language">
+        <a href="./weapon-build.html" aria-current="page" lang="zh-CN">中文</a>
+        <a href="./weapon-build-en.html" lang="en">EN</a>
+      </div>
+    </div>
+    <h1 class="serif">影之刃零 · 武器配装决策器</h1>
+    <p class="lead">这游戏有 25 把主武器，但真正的问题不是「哪把最强」，而是<strong>「我现在这个章节、这个打法，该拿哪把、配哪把副手」</strong>。回答四个问题，直接给你主推与备选，下面还有全武器速查表。</p>
+    <ul class="stats">
+      <li><b>25</b><span>把主武器</span></li>
+      <li><b>3</b><span>类武器形态</span></li>
+      <li><b>6</b><span>个进度阶段</span></li>
+      <li><b>2</b><span>把轮换位</span></li>
+    </ul>
+    <p class="meta">数据核对至 2026-11-05 · 适用 1.0 版本 · 推荐按机制而非纯面板</p>
+    <nav class="chips">
+      <a class="chip" href="#builder">开始匹配</a>
+      <a class="chip" href="#swap">为什么要带副手</a>
+      <a class="chip" href="#wtable">全武器速查</a>
+      <a class="chip" href="#lost">会错过的武器</a>
+      <a class="chip" href="./index.html">易错过清单 →</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="intro">
+    <p><strong>选择逻辑：</strong>先看章节（能不能拿到），再看手感（弹反、闪避还是站桩），最后看你当前卡的是什么——卡 BOSS、卡盾、卡群怪、卡人偶，答案完全不同。同一把「T0 轮椅」在错误场景会直接失效，比如斩马刀在人偶关就只是把普通刀。</p>
+  </div>
+
+  <section id="builder" aria-label="武器匹配">
+    <div id="builder-root"></div>
+  </section>
+
+  <section id="swap">
+    <h2 class="serif" style="margin-top:40px">为什么一定要带两把：切武器 = 回满杀气</h2>
+    <p style="color:var(--ink2);font-size:14.5px;max-width:720px">《影之刃零》的战斗是围绕两条杀气槽设计的：你的杀气会随时间回复，而<strong>敌人的杀气不会自然回复</strong>，清空之后红蓝光都无法反制。所以核心循环是「用杀气连招压制 → 杀气见底 → 切武器回满 → 接着压」。</p>
+    <ul style="color:var(--ink2);font-size:13.5px;line-height:1.9;max-width:720px">
+      <li><b>切武器立刻回满杀气</b>，这是全局最重要的一条操作，比任何单把武器的面板都值钱。</li>
+      <li><b>副手优先攻速快的</b>：黑伤双刃、白蟒赤练、妖锯这类，几刀就能把杀气堆回来。</li>
+      <li><b>脱手效果不随切换消失</b>：红妆鬼斩的石蒜花、乱莺剑的莺痕、妖锯的妖气，切走之后还在跳，所以它们当副手比当主手更划算。</li>
+      <li><b>天赋里优先点「切武器时改为释放特技」</b>，这一条会让整套手感质变。</li>
+    </ul>
+  </section>
+
+  <section id="wtable">
+    <h2 class="serif" style="margin-top:40px">全武器速查 · 25 把</h2>
+    <p style="color:var(--ink2);font-size:13.5px;margin:0 0 14px">按章节排序，可搜索、可按类型筛选。「机制」一栏比面板有用得多——这游戏的强度几乎全在机制上。</p>
+    <div id="wtable-root"></div>
+  </section>
+
+  <section id="lost">
+    <h2 class="serif" style="margin-top:40px">这几把武器，会跟着区域一起关掉</h2>
+    <div class="warn"><b>武器和支线是绑在一起的。</b>有些武器要靠异闻给，而异闻有截止点；还有些铸魂材料，只有在特定 BOSS 的特定阶段才会掉。下面这几条一旦错过，本周目就再也拿不到。</div>
+    <div class="xlink">
+      <a class="xcard" href="./index.html#r2">
+        <span class="xic"><span class="wicon-box" data-icon="w4"></span><span class="wicon-box" data-icon="w6"></span></span><b>炽刃 · 绝影</b>
+        <span>长形黑伤铸魂成炽刃，打玉琮前必须装上；黑伤双刃铸魂成绝影，需要玉琮第三阶段掉的混沌残铁·之二。打玉琮没装炽刃，战斗停在二阶段，两样一起没。</span>
+      </a>
+      <a class="xcard" href="./index.html#r5">
+        <span class="xic"><span class="wicon-box" data-icon="w9"></span><span class="wicon-box" data-icon="w21"></span><span class="wicon-box" data-icon="w20"></span></span><b>墨血无痕 · 血滴子 · 荡寇凶刃 · 玉双环</b>
+        <span>全在枷笼山。进戏梦山庄之后枷笼山整体封锁，这些一并错过。墨血无痕还要在「英雄悲歌」里向琉璃展示墨玑子的染血剑。</span>
+      </a>
+      <a class="xcard" href="./index.html#r1">
+        <span class="xic"><span class="wicon-box" data-icon="w5"></span></span><b>红妆鬼斩</b>
+        <span>本身不会错过（阿花随时能打），但她的场地里有「血肉花」，必须在击败白赤练前交给玉儿，否则连带杏林有继一起失败。</span>
+      </a>
+      <a class="xcard" href="./index.html#r5">
+        <span class="xic"><span class="wicon-box" data-icon="w18"></span></span><b>白影</b>
+        <span>梅谷湖风雪刀客掉落，属于可选 BOSS。进戏梦山庄前不打，后面就回不来了。</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2 class="serif">常见问题</h2>
+    <details><summary>哪把武器最强？直接告诉我一把。</summary><p>没有一把通吃。硬要选一把「最省心」，是<b>亡命斩马刀</b>——吸血、削韧高、容错拉满，普通怪和多数 BOSS 都能无脑压。但它对人偶、金身、幻体无效，陆家村开始就要换。</p></details>
+    <details><summary>斩马刀为什么打不动陆家村的人偶？</summary><p>人偶类敌人免疫流血和吸血。这是机制克制，不是你操作问题。换成红妆鬼斩、破军、乱莺剑，或者带上活木符让吸血重新生效。</p></details>
+    <details><summary>强化材料不够，不敢乱升怎么办？</summary><p>放心试：强化可以回退并返还全部材料，10 级前免费，10 级后消耗兵刃逆练符，20 级后两张。一周目资源大约只够重点养一把主力，副武器升到 19 级左右先停。</p></details>
+    <details><summary>面板高的武器是不是更好？</summary><p>不是。这游戏后期武器面板自然更高，但强度差距主要在机制：能否削杀气、能否破盾、异常状态是否对人偶生效。面板只是下限。</p></details>
+  </section>
+
+  <div class="callout" style="margin-top:24px">
+    <h3>开着这个页面开荒</h3>
+    <ul>
+      <li>卡 BOSS 时先回到上面换一组答案，看是不是「武器选错了」而不是「手不行」。</li>
+      <li>进新章节第一件事：打开速查表，看这一章新解锁了什么、值不值得换。</li>
+      <li>怕漏支线漏武器，就把<a href="./index.html">易错过内容清单</a>一起开着，每过一个红线节点对一遍。</li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>武器数据依据 1.0 版本实机与社区验证整理，核对至 2026-11-05。版本更新后面板与机制可能调整，<b>以游戏内图鉴为准</b>。推荐为编辑判断，不是唯一答案。</p>
+    <p><a href="./index.html">← 易错过内容清单</a> · <a href="./privacy.html">隐私政策</a></p>
+  </div>
+</footer>
+
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<script src="./assets/weapon-icons.js" defer></script>
+<script src="./assets/weapons.js" defer></script>
+<script>
+(function(){
+  var b=document.getElementById('backtop');
+  window.addEventListener('scroll',function(){b.style.display=window.scrollY>600?'block':'none';});
+  b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
