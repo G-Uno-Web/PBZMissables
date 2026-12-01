@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# 广告抓取程序（AdSense 需要能抓取页面才能匹配广告）
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://pbzmissables.g-uno.top/sitemap.xml
