@@ -2,27 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>./index.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="./index.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="./en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="./en.html"/>
+    <loc>https://pbzmissables.g-uno.top/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pbzmissables.g-uno.top/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pbzmissables.g-uno.top/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pbzmissables.g-uno.top/en"/>
   </url>
   <url>
-    <loc>./en.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="./index.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="./en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="./en.html"/>
+    <loc>https://pbzmissables.g-uno.top/en</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pbzmissables.g-uno.top/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pbzmissables.g-uno.top/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pbzmissables.g-uno.top/en"/>
   </url>
   <url>
-    <loc>./weapon-build.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="./weapon-build.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="./weapon-build-en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="./weapon-build-en.html"/>
+    <loc>https://pbzmissables.g-uno.top/weapon-build</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pbzmissables.g-uno.top/weapon-build"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pbzmissables.g-uno.top/weapon-build-en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pbzmissables.g-uno.top/weapon-build-en"/>
   </url>
   <url>
-    <loc>./weapon-build-en.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="./weapon-build.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="./weapon-build-en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="./weapon-build-en.html"/>
+    <loc>https://pbzmissables.g-uno.top/weapon-build-en</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pbzmissables.g-uno.top/weapon-build"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pbzmissables.g-uno.top/weapon-build-en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pbzmissables.g-uno.top/weapon-build-en"/>
   </url>
 </urlset>
